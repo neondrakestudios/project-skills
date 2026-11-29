@@ -1,0 +1,16 @@
+# Flutter: tool state, build output and symbol files
+.dart_tool/
+.flutter-plugins-dependencies
+.pub-cache/
+.pub/
+.widget_preview/
+*.iml
+**/ios/Flutter/.last_build_id
+app.*.symbols
+app.*.map.json
+{{flutter_root}}build/
+{{flutter_root}}coverage/
+{{flutter_root}}doc/api/
+{{flutter_root}}android/app/debug
+{{flutter_root}}android/app/profile
+{{flutter_root}}android/app/release

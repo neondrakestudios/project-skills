@@ -92,7 +92,7 @@ kinds/NAME/
 └── VAULT/…                  a vault the kind declares, e.g. writing's project-named vault `.obsidian/`
 ```
 
-Base templates stay kind-neutral. Text that depends on the docs vault or on pull requests sits in `{{#docs}}…{{/docs}}` or `{{#pull_requests}}…{{/pull_requests}}` sections, with `{{^flag}}` for the opposite. A stack can declare its own flags in `stack.md`'s `flags` field, as `storyline` does with `series`; its notes say how each is decided, and a `NAME=yes|no` argument sets it.
+Base templates stay kind-neutral. Text that depends on the docs vault or on pull requests sits in `{{#docs}}…{{/docs}}` or `{{#pull_requests}}…{{/pull_requests}}` sections, with `{{^flag}}` for the opposite. A stack can declare its own flags in `stack.md`'s `flags` field, as `storyline` does with `series`; its notes say how each is decided, and a `NAME=yes|no` argument sets it. A choice among several options is one flag per option, at most one true: `flutter` asks which architecture an app uses and sets `flutter_mvvm`, `flutter_riverpod` or `flutter_bloc`. Sections nest, so `{{^a}}{{^b}}…{{/b}}{{/a}}` holds text for when neither is chosen.
 
 ### Adding a stack
 
